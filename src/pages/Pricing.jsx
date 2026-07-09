@@ -260,7 +260,7 @@ export default function Pricing() {
     // Also fetch AI diagnosis
     setIsLoadingAI(true);
     try {
-      const ai = diagnose({ deviceType: device, symptoms, attempts: attempted });
+      const ai = diagnose({ deviceType: device, symptoms, attempts: attempted, type });
       setDiagnosis(ai);
     } catch {
       // diagnosis optional, don't block

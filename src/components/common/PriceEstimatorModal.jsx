@@ -169,7 +169,7 @@ export default function PriceEstimatorModal({ open, onClose }) {
 
     setIsLoadingAI(true);
     try {
-      const ai = diagnose({ deviceType: device, symptoms, attempts: attempted });
+      const ai = diagnose({ deviceType: device, symptoms, attempts: attempted, type });
       setDiagnosis(ai);
     } catch { /* diagnosis optional */ }
     setIsLoadingAI(false);

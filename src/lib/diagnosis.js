@@ -90,7 +90,9 @@ const LOGICAL_DOS = [
  */
 export function diagnose(input = {}) {
   const { deviceType = '', symptoms = [], dataImportance = '', attempts } = input;
-  const type = classify({ deviceType, symptoms });
+  // Callers that already know the failure class (e.g. the price estimators) can
+  // pass `type` directly; otherwise infer it from the symptoms/device.
+  const type = input.type || classify({ deviceType, symptoms });
   const attempted = attemptedRecovery(attempts);
   const critical = /critical|business|irreplaceable|very|high/i.test(String(dataImportance));
 
