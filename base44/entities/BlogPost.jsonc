@@ -1,0 +1,62 @@
+{
+  "name": "BlogPost",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Blog post title"
+    },
+    "title_ar": {
+      "type": "string",
+      "description": "Arabic title"
+    },
+    "slug": {
+      "type": "string",
+      "description": "URL-friendly slug"
+    },
+    "excerpt": {
+      "type": "string",
+      "description": "Short description"
+    },
+    "excerpt_ar": {
+      "type": "string",
+      "description": "Arabic excerpt"
+    },
+    "content": {
+      "type": "string",
+      "description": "Full blog content in markdown"
+    },
+    "content_ar": {
+      "type": "string",
+      "description": "Arabic content"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "case-study",
+        "guide",
+        "news",
+        "tips"
+      ],
+      "description": "Post category"
+    },
+    "featured_image": {
+      "type": "string",
+      "description": "Featured image URL"
+    },
+    "published": {
+      "type": "boolean",
+      "default": true
+    },
+    "read_time": {
+      "type": "number",
+      "description": "Estimated read time in minutes"
+    }
+  },
+  "required": [
+    "title",
+    "slug",
+    "content",
+    "category"
+  ]
+}

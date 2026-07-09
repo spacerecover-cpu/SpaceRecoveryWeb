@@ -1,0 +1,40 @@
+{
+  "name": "Review",
+  "type": "object",
+  "properties": {
+    "customer_name": {
+      "type": "string",
+      "description": "Name of the customer who left the review"
+    },
+    "rating": {
+      "type": "number",
+      "description": "Star rating from 1 to 5",
+      "default": 5
+    },
+    "review_text": {
+      "type": "string",
+      "description": "Full text of the review"
+    },
+    "review_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the review was submitted"
+    },
+    "source": {
+      "type": "string",
+      "description": "Where the review came from (e.g. Google, Facebook, Internal)",
+      "default": "Google"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "description": "Whether to display this review on the homepage carousel",
+      "default": false
+    }
+  },
+  "required": [
+    "customer_name",
+    "rating",
+    "review_text",
+    "review_date"
+  ]
+}

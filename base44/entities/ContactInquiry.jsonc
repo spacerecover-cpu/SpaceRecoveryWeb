@@ -1,0 +1,115 @@
+{
+  "name": "ContactInquiry",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Contact name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Contact email"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "service_type": {
+      "type": "string",
+      "enum": [
+        "data-recovery",
+        "digital-forensics",
+        "data-destruction",
+        "cyber-security",
+        "data-backup",
+        "other"
+      ],
+      "description": "Service interested in"
+    },
+    "device_type": {
+      "type": "string",
+      "description": "Type of device"
+    },
+    "message": {
+      "type": "string",
+      "description": "Inquiry message"
+    },
+    "attachment_url": {
+      "type": "string",
+      "description": "Attached file URL"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "in-progress",
+        "resolved"
+      ],
+      "default": "new"
+    },
+    "is_emergency": {
+      "type": "boolean",
+      "default": false
+    },
+    "spam_score": {
+      "type": "number",
+      "description": "AI spam detection score (0-100)"
+    },
+    "is_spam": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether message is flagged as spam"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "urgent"
+      ],
+      "description": "AI-determined message priority"
+    },
+    "urgency_score": {
+      "type": "number",
+      "description": "AI-determined urgency score (0-100)"
+    },
+    "category": {
+      "type": "string",
+      "description": "AI-categorized inquiry type"
+    },
+    "sentiment": {
+      "type": "string",
+      "enum": [
+        "positive",
+        "neutral",
+        "negative",
+        "frustrated",
+        "desperate"
+      ],
+      "description": "AI-detected emotional sentiment"
+    },
+    "draft_response": {
+      "type": "string",
+      "description": "AI-generated draft response for the inquiry"
+    },
+    "keywords": {
+      "type": "string",
+      "description": "JSON array of extracted keywords"
+    },
+    "auto_response_sent": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether auto-response email was sent"
+    },
+    "ai_summary": {
+      "type": "string",
+      "description": "AI-generated summary of the inquiry"
+    }
+  },
+  "required": [
+    "name",
+    "email",
+    "message"
+  ]
+}
