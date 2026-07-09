@@ -10,38 +10,38 @@ import { useLanguage } from '../common/LanguageContext';
 import DiagnosticWizardModal from '../common/DiagnosticWizardModal';
 
 const LOGO_URL =
-  'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/17a50ea85_SpaceRecoveryLogoBlue.png';
+  '/images/17a50ea85_SpaceRecoveryLogoBlue.png';
 
 const WHATSAPP_URL = 'https://api.whatsapp.com/send?phone=96896312346';
 const PHONE_URL = 'tel:+96896312346';
 
 const heroImages = [
   {
-    src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/fa19e701b_2020_10_11_15_47_IMG_4483.jpg',
+    src: '/images/fa19e701b_2020_10_11_15_47_IMG_4483.jpg',
     caption: { en: 'Clean Room Lab Operations', ar: 'عمليات غرفة التنظيف' },
     sub: { en: 'Class 100 clean room · Muscat, Oman', ar: 'غرفة نظيفة فئة 100 · مسقط، عُمان' },
     badge: { en: 'ISO Certified Lab', ar: 'مختبر معتمد ISO' },
   },
   {
-    src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/972a696b2_10521C82-1C44-4E92-BF9E-284DACFC804F.jpg',
+    src: '/images/972a696b2_10521C82-1C44-4E92-BF9E-284DACFC804F.jpg',
     caption: { en: 'PC-3000 Recovery System', ar: 'نظام استعادة PC-3000' },
     sub: { en: 'Industry-leading recovery hardware', ar: 'أجهزة استعادة رائدة في الصناعة' },
     badge: { en: 'PC-3000 Certified', ar: 'معتمد PC-3000' },
   },
   {
-    src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/af3526d9b_8A850A7E-7C38-4BE7-B81B-C9562FC3B4B4.jpg',
+    src: '/images/af3526d9b_8A850A7E-7C38-4BE7-B81B-C9562FC3B4B4.jpg',
     caption: { en: 'Microscope-Level Precision', ar: 'دقة على مستوى المجهر' },
     sub: { en: 'Micro-soldering & platter inspection', ar: 'لحام دقيق وفحص القرص' },
     badge: { en: 'Class 100 Clean Room', ar: 'غرفة نظيفة فئة 100' },
   },
   {
-    src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/2d6feaf5e_870DA96C-AB36-40D6-882A-0DA43E9722C8.jpg',
+    src: '/images/2d6feaf5e_870DA96C-AB36-40D6-882A-0DA43E9722C8.jpg',
     caption: { en: 'HDD Platter Recovery', ar: 'استعادة أقراص HDD' },
     sub: { en: 'Hands-on expert recovery · confidential', ar: 'استعادة يدوية خبيرة · سرية تامة' },
     badge: { en: 'NDA Protected', ar: 'محمي باتفاقية سرية' },
   },
   {
-    src: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/aaf9181e9_SRSERVR.jpg',
+    src: '/images/aaf9181e9_SRSERVR.jpg',
     caption: { en: 'Server & RAID Recovery', ar: 'استعادة الخوادم و RAID' },
     sub: { en: 'Enterprise-grade server specialists', ar: 'متخصصون في استعادة الخوادم المؤسسية' },
     badge: { en: '24/7 Emergency', ar: 'طوارئ 24/7' },

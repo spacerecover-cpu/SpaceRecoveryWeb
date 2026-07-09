@@ -15,7 +15,7 @@ const features = [
     descriptionAr: 'ادفع فقط في حالة استرداد بياناتك بنجاح.',
     color: 'from-green-500 to-emerald-600',
     badge: 'FREE',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/d67992da5_generated_image.png'
+    image: '/images/d67992da5_generated_image.png'
   },
   {
     icon: Microscope,
@@ -24,7 +24,7 @@ const features = [
     description: 'Proven recovery success for all major media types.',
     descriptionAr: 'نجاح مثبت في الاسترداد لجميع أنواع الوسائط الرئيسية.',
     color: 'from-blue-500 to-indigo-600',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/e334d107f_generated_image.png'
+    image: '/images/e334d107f_generated_image.png'
   },
   {
     icon: BadgeCheck,
@@ -33,7 +33,7 @@ const features = [
     description: 'Class 100 cleanroom for safe handling of damaged devices.',
     descriptionAr: 'غرفة نظيفة من الدرجة 100 للتعامل الآمن مع الأجهزة التالفة.',
     color: 'from-purple-500 to-violet-600',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/2c8a454f0_generated_image.png'
+    image: '/images/2c8a454f0_generated_image.png'
   },
   {
     icon: Lock,
@@ -42,7 +42,7 @@ const features = [
     description: 'Strict confidentiality with secure protocols.',
     descriptionAr: 'سرية تامة مع بروتوكولات آمنة.',
     color: 'from-red-500 to-rose-600',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/90d3a73b9_generated_image.png'
+    image: '/images/90d3a73b9_generated_image.png'
   },
   {
     icon: Wrench,
@@ -51,7 +51,7 @@ const features = [
     description: 'PC-3000, MRT, Salvation Data, Autopsy & more.',
     descriptionAr: 'PC-3000، MRT، Salvation Data، Autopsy والمزيد.',
     color: 'from-orange-500 to-amber-600',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/c0e340d02_generated_image.png'
+    image: '/images/c0e340d02_generated_image.png'
   },
   {
     icon: Users,
@@ -60,7 +60,7 @@ const features = [
     description: 'Thousands of complex recoveries completed.',
     descriptionAr: 'آلاف عمليات الاسترداد المعقدة المكتملة.',
     color: 'from-cyan-500 to-teal-600',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/ed2c9c8b8_generated_image.png'
+    image: '/images/ed2c9c8b8_generated_image.png'
   }
 ];
 

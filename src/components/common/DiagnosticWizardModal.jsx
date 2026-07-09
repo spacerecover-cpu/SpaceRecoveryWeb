@@ -8,7 +8,7 @@ import {
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { useLanguage } from './LanguageContext';
-import { base44 } from '@/api/base44Client';
+import { diagnose, explainTerm as explainTermText } from '@/lib/diagnosis';
 import { Link } from 'react-router-dom';
 import { createPageUrl } from '@/utils';
 import { createPortal } from 'react-dom';
@@ -182,10 +182,7 @@ export default function DiagnosticWizardModal({ open, onClose }) {
   const explainTerm = async (term) => {
     setIsLoadingAI(true);
     try {
-      const explanation = await base44.integrations.Core.InvokeLLM({
-        prompt: `Explain the following data recovery term in simple, non-technical language (2-3 sentences max): "${term}". Make it easy for a regular person to understand.`,
-      });
-      setAiExplanation(explanation);
+      setAiExplanation(explainTermText(term));
     } catch {
       setAiExplanation('Unable to load explanation. Please try again.');
     }
@@ -195,34 +192,7 @@ export default function DiagnosticWizardModal({ open, onClose }) {
   const generateRecommendation = async () => {
     setIsLoadingAI(true);
     try {
-      const analysis = await base44.integrations.Core.InvokeLLM({
-        prompt: `Based on this data loss situation, provide expert recommendations:
-Device Type: ${answers.deviceType}
-Symptoms: ${answers.symptoms.join(', ')}
-Data Importance: ${answers.dataImportance}
-Recovery Attempts: ${answers.attempts}
-
-Provide:
-1. severity: "low" | "medium" | "high" | "critical"
-2. recommended_action: Brief action to take
-3. explanation: 2-3 sentences explaining the situation
-4. dos: Array of 3 things they SHOULD do
-5. donts: Array of 3 things they SHOULD NOT do
-6. urgency: "immediate" | "soon" | "moderate"
-7. relevant_service: "HDD Recovery" | "SSD Recovery" | "RAID Recovery" | "Mobile Recovery" | "Data Recovery"`,
-        response_json_schema: {
-          type: 'object',
-          properties: {
-            severity: { type: 'string' },
-            recommended_action: { type: 'string' },
-            explanation: { type: 'string' },
-            dos: { type: 'array', items: { type: 'string' } },
-            donts: { type: 'array', items: { type: 'string' } },
-            urgency: { type: 'string' },
-            relevant_service: { type: 'string' },
-          },
-        },
-      });
+      const analysis = diagnose(answers);
       setRecommendation(analysis);
       setShowResult(true);
     } catch {

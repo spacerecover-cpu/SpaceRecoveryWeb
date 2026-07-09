@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, Search, HelpCircle, MessageCircle, Grid3X3, Settings, RotateCcw, HardDrive, Cpu, Server, Smartphone, MemoryStick, Shield, Lock, Zap, Database, Scale, DollarSign, Eye } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { useLanguage } from '../components/common/LanguageContext';
-import { base44 } from '@/api/base44Client';
+import { getFAQs } from '@/content';
 import { useQuery } from '@tanstack/react-query';
 import ReactMarkdown from 'react-markdown';
 
@@ -149,7 +149,7 @@ export default function FAQ() {
 
   const { data: dbFaqs = [] } = useQuery({
     queryKey: ['faqs'],
-    queryFn: () => base44.entities.FAQ.list('order', 100),
+    queryFn: () => getFAQs(),
   });
 
   useEffect(() => {

@@ -10,17 +10,17 @@ import { createPageUrl } from '@/utils';
 import { useLanguage } from '../common/LanguageContext';
 
 const recoveryTypes = [
-  { icon: HardDrive, name: 'Hard Disk Drive (HDD)', nameAr: 'قرص صلب (HDD)', href: 'HDDRecovery', image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/e4ba78df0_generated_image.png', size: 'large' },
-  { icon: Cpu, name: 'Solid State Drive (SSD)', nameAr: 'محرك الحالة الصلبة (SSD)', href: 'SSDRecovery', image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/c0e340d02_generated_image.png', size: 'large' },
-  { icon: Server, name: 'RAID Server', nameAr: 'خادم RAID', href: 'RAIDRecovery', image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/eb5b10495_generated_image.png', size: 'large' },
-  { icon: MemoryStick, name: 'Memory Card', nameAr: 'بطاقة الذاكرة', href: 'MemoryCardRecovery', image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/d6c3d5d76_generated_image.png', size: 'small' },
-  { icon: AlertTriangle, name: 'Ransomware', nameAr: 'برامج الفدية', href: 'RansomwareRecovery', image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/90d3a73b9_generated_image.png', size: 'small' },
-  { icon: Smartphone, name: 'Mobile Phone', nameAr: 'الهاتف المحمول', href: 'MobileRecovery', image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/29429628e_generated_image.png', size: 'small' },
-  { icon: Monitor, name: 'iMac / Mac', nameAr: 'آيماك / ماك', href: 'iMacRecovery', image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/990190e7d_generated_image.png', size: 'small' },
-  { icon: Laptop, name: 'Laptop', nameAr: 'لابتوب', href: 'LaptopRecovery', image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/d81c784e4_generated_image.png', size: 'small' },
-  { icon: Database, name: 'NAS Storage', nameAr: 'تخزين NAS', href: 'NASRecovery', image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/3a413a918_generated_image.png', size: 'small' },
-  { icon: Film, name: 'CCTV / DVR', nameAr: 'CCTV / DVR', href: 'CCTVRecovery', image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/e267129bd_generated_image.png', size: 'small' },
-  { icon: Camera, name: 'Camera', nameAr: 'كاميرا', href: 'CameraRecovery', image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/cd91fbbda_generated_image.png', size: 'small' },
+  { icon: HardDrive, name: 'Hard Disk Drive (HDD)', nameAr: 'قرص صلب (HDD)', href: 'HDDRecovery', image: '/images/e4ba78df0_generated_image.png', size: 'large' },
+  { icon: Cpu, name: 'Solid State Drive (SSD)', nameAr: 'محرك الحالة الصلبة (SSD)', href: 'SSDRecovery', image: '/images/c0e340d02_generated_image.png', size: 'large' },
+  { icon: Server, name: 'RAID Server', nameAr: 'خادم RAID', href: 'RAIDRecovery', image: '/images/eb5b10495_generated_image.png', size: 'large' },
+  { icon: MemoryStick, name: 'Memory Card', nameAr: 'بطاقة الذاكرة', href: 'MemoryCardRecovery', image: '/images/d6c3d5d76_generated_image.png', size: 'small' },
+  { icon: AlertTriangle, name: 'Ransomware', nameAr: 'برامج الفدية', href: 'RansomwareRecovery', image: '/images/90d3a73b9_generated_image.png', size: 'small' },
+  { icon: Smartphone, name: 'Mobile Phone', nameAr: 'الهاتف المحمول', href: 'MobileRecovery', image: '/images/29429628e_generated_image.png', size: 'small' },
+  { icon: Monitor, name: 'iMac / Mac', nameAr: 'آيماك / ماك', href: 'iMacRecovery', image: '/images/990190e7d_generated_image.png', size: 'small' },
+  { icon: Laptop, name: 'Laptop', nameAr: 'لابتوب', href: 'LaptopRecovery', image: '/images/d81c784e4_generated_image.png', size: 'small' },
+  { icon: Database, name: 'NAS Storage', nameAr: 'تخزين NAS', href: 'NASRecovery', image: '/images/3a413a918_generated_image.png', size: 'small' },
+  { icon: Film, name: 'CCTV / DVR', nameAr: 'CCTV / DVR', href: 'CCTVRecovery', image: '/images/e267129bd_generated_image.png', size: 'small' },
+  { icon: Camera, name: 'Camera', nameAr: 'كاميرا', href: 'CameraRecovery', image: '/images/cd91fbbda_generated_image.png', size: 'small' },
 ];
 
 function BentoCard({ type, isRTL, className = '', delay = 0, large = false }) {

@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Send, Loader2, CheckCircle, Upload, Zap, DollarSign, Phone, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { base44 } from '@/api/base44Client';
 import { useLanguage } from '../common/LanguageContext';
 import DiagnosticWizardModal from '../common/DiagnosticWizardModal';
 import PriceEstimatorModal from '../common/PriceEstimatorModal';
@@ -21,7 +20,6 @@ const contacts = [
 export default function HDDEvalForm() {
   const { isRTL } = useLanguage();
   const [form, setForm] = useState({ name: '', phone: '', email: '', device_type: 'Hard Drive (HDD)', brand: '', capacity: '', message: '', urgency: 'standard', contact_method: 'whatsapp' });
-  const [file, setFile] = useState(null);
   const [loading, setLoading] = useState(false);
   const [done, setDone] = useState(false);
   const [showDiag, setShowDiag] = useState(false);
@@ -34,18 +32,22 @@ export default function HDDEvalForm() {
     if (!form.name || !form.phone || !form.message) return;
     setLoading(true);
     try {
-      let attachment_url = '';
-      if (file) {
-        const { file_url } = await base44.integrations.Core.UploadFile({ file });
-        attachment_url = file_url;
-      }
-      await base44.entities.ContactInquiry.create({
-        name: form.name, email: form.email, phone: form.phone,
-        service_type: 'data-recovery',
-        device_type: `${form.device_type} | Brand: ${form.brand} | Capacity: ${form.capacity} | Urgency: ${form.urgency} | Contact: ${form.contact_method}`,
-        message: form.message, attachment_url,
-        is_emergency: form.urgency === 'emergency', status: 'new'
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          phone: form.phone,
+          service_type: 'data-recovery',
+          device_type: `${form.device_type} | Brand: ${form.brand} | Capacity: ${form.capacity} | Urgency: ${form.urgency} | Contact: ${form.contact_method}`,
+          message: form.message,
+          is_emergency: form.urgency === 'emergency',
+          source: 'hdd-eval',
+        }),
       });
+      const result = await res.json().catch(() => ({}));
+      if (!res.ok || !result.ok) throw new Error(result.error || 'Request failed');
       setDone(true);
     } catch (err) {
       alert(isRTL ? 'حدث خطأ. حاول مرة أخرى.' : 'An error occurred. Please try again.');

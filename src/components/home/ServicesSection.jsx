@@ -22,7 +22,7 @@ const services = [
     iconBg: 'bg-blue-50 group-hover:bg-blue-600',
     bar: 'from-blue-500 to-blue-600',
     ctaText: 'text-blue-600',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/e4ba78df0_generated_image.png',
+    image: '/images/e4ba78df0_generated_image.png',
     featured: true
   },
   {

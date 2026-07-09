@@ -59,7 +59,7 @@ export default function Header() {
             <div className="relative">
               <div className={`w-10 h-10 rounded-xl overflow-hidden flex items-center justify-center`}>
                 <img 
-                  src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/17a50ea85_SpaceRecoveryLogoBlue.png"
+                  src="/images/17a50ea85_SpaceRecoveryLogoBlue.png"
                   alt="Space Recovery — Home"
                   className="w-full h-full object-contain rounded-xl"
                   style={{ imageRendering: 'crisp-edges' }}

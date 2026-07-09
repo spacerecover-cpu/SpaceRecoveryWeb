@@ -63,7 +63,7 @@ export default function Home() {
       ogImage.setAttribute('property', 'og:image');
       document.head.appendChild(ogImage);
     }
-    ogImage.setAttribute('content', 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/17a50ea85_SpaceRecoveryLogoBlue.png');
+    ogImage.setAttribute('content', '/images/17a50ea85_SpaceRecoveryLogoBlue.png');
 
     let ogLocale = document.querySelector('meta[property="og:locale"]');
     if (!ogLocale) {
@@ -88,7 +88,7 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Space Data Recovery",
-    "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/17a50ea85_SpaceRecoveryLogoBlue.png",
+    "image": "/images/17a50ea85_SpaceRecoveryLogoBlue.png",
     "description": "Professional data recovery, digital forensics, and IT services in Oman. ISO-certified clean room facility in Muscat.",
     "address": {
       "@type": "PostalAddress",

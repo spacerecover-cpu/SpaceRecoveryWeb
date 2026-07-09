@@ -1,0 +1,38 @@
+[
+  {
+    "id": "692c7c8fcfbe96c7e41d815b",
+    "name": "Fatima Al-Balushi",
+    "company": "Al-Balushi Law Firm",
+    "role": "Managing Partner",
+    "content": "Their digital forensics team provided crucial evidence for our legal case. The chain of custody documentation was impeccable and court-ready.",
+    "content_ar": "قدم فريق الطب الشرعي الرقمي أدلة حاسمة لقضيتنا القانونية. كانت وثائق سلسلة الحفظ لا تشوبها شائبة.",
+    "rating": 5,
+    "avatar_url": null,
+    "service_used": "Digital Forensics",
+    "featured": true
+  },
+  {
+    "id": "692c7c8fcfbe96c7e41d815c",
+    "name": "Mohammed Al-Hinai",
+    "company": "Freelance",
+    "role": "Professional Photographer",
+    "content": "Lost years of wedding photos when my SD card failed. Space Recovery retrieved everything! I cannot thank them enough for saving my clients' precious memories.",
+    "content_ar": "فقدت سنوات من صور الزفاف عندما فشلت بطاقة SD. استردت سبيس ريكفري كل شيء!",
+    "rating": 5,
+    "avatar_url": null,
+    "service_used": "Memory Card Recovery",
+    "featured": true
+  },
+  {
+    "id": "692c7c8fcfbe96c7e41d815a",
+    "name": "Ahmed Al-Rashidi",
+    "company": "Oman National Bank",
+    "role": "IT Director",
+    "content": "Space Recovery saved our critical banking data after a server crash. Their professionalism and speed were exceptional. Highly recommended for any organization.",
+    "content_ar": "أنقذت سبيس ريكفري بياناتنا المصرفية الحرجة بعد تعطل الخادم. كانت احترافيتهم وسرعتهم استثنائية.",
+    "rating": 5,
+    "avatar_url": null,
+    "service_used": "RAID Server Recovery",
+    "featured": true
+  }
+]

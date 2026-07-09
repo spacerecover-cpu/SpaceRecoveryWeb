@@ -51,7 +51,7 @@ export default function Footer() {
             <Link to={createPageUrl('Home')} className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-xl overflow-hidden flex items-center justify-center">
                 <img 
-                  src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/17a50ea85_SpaceRecoveryLogoBlue.png"
+                  src="/images/17a50ea85_SpaceRecoveryLogoBlue.png"
                   alt="Space Recovery"
                   className="w-full h-full object-contain rounded-xl"
                   style={{ imageRendering: 'crisp-edges' }}

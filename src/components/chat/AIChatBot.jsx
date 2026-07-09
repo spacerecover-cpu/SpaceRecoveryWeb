@@ -6,7 +6,7 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { base44 } from '@/api/base44Client';
+import { getBotReply } from '@/lib/faqBot';
 import { useLanguage } from '../common/LanguageContext';
 import AssistantMessage from './AssistantMessage';
 import ChatEngagementLabel from './ChatEngagementLabel';
@@ -60,36 +60,9 @@ export default function AIChatBot() {
     setInput('');
     setIsLoading(true);
 
-    const systemPrompt = `You are the AI assistant for Space Recovery, Oman's leading data recovery and digital forensics company.
-
-Company Info:
-- Location: Office #204, 2nd Floor, Azaiba Mall, Azaiba, Muscat, Oman PC:130
-- Phone: +968 963 12346, +968 963 12347
-- Email: info@spacedatarecovery.com, help@spacedatarecovery.com
-- Hours: Sun-Thu 9AM-8PM, Sat 10AM-8PM, Fri & Holidays Closed, Emergency 24/7
-
-Services:
-1. Data Recovery - HDD, SSD, RAID, NAS, mobile phones, memory cards, ransomware recovery
-2. Digital Forensics - Evidence collection, chain of custody, expert testimony
-3. Data Destruction - Secure wiping and physical destruction with certificates
-4. Cyber Security - Audits, penetration testing, malware analysis
-5. Data Backup - Cloud backup, disaster recovery solutions
-
-Key Features:
-- No Data No Fee guarantee
-- ISO-Certified Class 100 Clean Room
-- 10+ years experience, 10,000+ cases solved
-- Tools: PC-3000, MRT, Salvation Data, Autopsy
-
-Important: Never state or imply that evaluations or assessments are free. The company does NOT offer free evaluations. Always refer to them as "Quick Evaluation" or "Device Evaluation".
-
-Be helpful, professional, and concise. Format responses using Markdown: use **bold** for key points, bullet lists with - for steps, numbered lists where appropriate, short paragraphs, and ## headings for sections. Keep responses scannable and easy to read. Never expose raw markdown symbols. Direct complex inquiries to contact the team directly.`;
-
     try {
-      const response = await base44.integrations.Core.InvokeLLM({
-        prompt: `${systemPrompt}\n\nUser: ${text}\n\nAssistant:`,
-      });
-      
+      const response = getBotReply(text, { isRTL });
+
       setMessages(prev => [...prev, { role: 'assistant', content: response }]);
     } catch (error) {
       setMessages(prev => [...prev, { 

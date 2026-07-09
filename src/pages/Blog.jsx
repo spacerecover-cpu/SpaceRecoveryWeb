@@ -5,121 +5,7 @@ import { Calendar, Clock, ArrowRight, Search, TrendingUp, Award, Users, Sparkles
 import { createPageUrl } from '@/utils';
 import { Input } from '@/components/ui/input';
 import { useLanguage } from '../components/common/LanguageContext';
-import { base44 } from '@/api/base44Client';
-
-const staticBlogPosts = [
-  {
-    id: 1,
-    title: 'Clean Room Data Recovery: Why It Matters',
-    titleAr: 'استعادة البيانات في الغرفة النظيفة: لماذا هي مهمة',
-    excerpt: 'Understanding the importance of ISO-certified clean room environments for successful data recovery from damaged hard drives.',
-    excerptAr: 'فهم أهمية بيئات الغرف النظيفة المعتمدة من ISO لاستعادة البيانات بنجاح من محركات الأقراص الثابتة التالفة.',
-    category: 'guide',
-    image: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/fa19e701b_2020_10_11_15_47_IMG_4483.jpg',
-    readTime: 5,
-    date: '2024-01-15',
-    featured: true
-  },
-  {
-    id: 2,
-    title: 'Why Data Recovery Is Expensive?',
-    titleAr: 'لماذا استعادة البيانات مكلفة؟',
-    excerpt: 'A detailed look at the specialized equipment, expertise, and processes that go into professional data recovery services.',
-    excerptAr: 'نظرة مفصلة على المعدات المتخصصة والخبرة والعمليات التي تدخل في خدمات استعادة البيانات المهنية.',
-    category: 'guide',
-    image: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/5f277d041_0_XMWf3f8SDIdRGMdn.jpg',
-    readTime: 7,
-    date: '2024-01-12'
-  },
-  {
-    id: 3,
-    title: 'Recovering Data From Dead SD Cards',
-    titleAr: 'استعادة البيانات من بطاقات SD الميتة',
-    excerpt: 'Monolithic SD card recovery techniques and how we successfully retrieve data from cards with no visible damage.',
-    excerptAr: 'تقنيات استعادة بطاقة SD المتجانسة وكيفية استرداد البيانات بنجاح من البطاقات التي لا تظهر عليها أضرار مرئية.',
-    category: 'case-study',
-    image: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/ae4dd15ef_SpiderNeelde.jpg',
-    readTime: 6,
-    date: '2024-01-10'
-  },
-  {
-    id: 4,
-    title: 'Full Board Swap Data Recovery for Mobile Phones',
-    titleAr: 'استعادة البيانات بتبديل اللوحة الكاملة للهواتف المحمولة',
-    excerpt: 'Mobile phone motherboard failures and advanced micro-soldering techniques for recovering data from damaged logic boards.',
-    excerptAr: 'فشل اللوحة الأم للهاتف المحمول وتقنيات اللحام الدقيق المتقدمة لاستعادة البيانات من اللوحات المنطقية التالفة.',
-    category: 'case-study',
-    image: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/8c0db2633_broken_iphone_by_wh4y-d3b1dup.png',
-    readTime: 8,
-    date: '2024-01-08'
-  },
-  {
-    id: 5,
-    title: 'The Importance of Data Backup',
-    titleAr: 'أهمية النسخ الاحتياطي للبيانات',
-    excerpt: 'Why every business and individual needs a robust backup strategy, and the 3-2-1 backup rule explained.',
-    excerptAr: 'لماذا تحتاج كل شركة وفرد إلى استراتيجية نسخ احتياطي قوية، وشرح قاعدة النسخ الاحتياطي 3-2-1.',
-    category: 'tips',
-    image: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/d57e45c5c_70e5a6955ebc8d6a8d82c84ae38b4c58.jpg',
-    readTime: 4,
-    date: '2024-01-05'
-  },
-  {
-    id: 6,
-    title: 'What Is Head Replacement Recovery?',
-    titleAr: 'ما هي استعادة استبدال الرأس؟',
-    excerpt: 'Understanding head assembly replacement, one of the most complex data recovery procedures for mechanically failed drives.',
-    excerptAr: 'فهم استبدال مجموعة الرأس، واحدة من أكثر إجراءات استعادة البيانات تعقيدًا للمحركات المتضررة ميكانيكيًا.',
-    category: 'guide',
-    image: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/fa19e701b_2020_10_11_15_47_IMG_4483.jpg',
-    readTime: 6,
-    date: '2024-01-03'
-  },
-  {
-    id: 7,
-    title: 'How to Avoid Data Loss',
-    titleAr: 'كيف تتجنب فقدان البيانات',
-    excerpt: 'Practical tips and best practices to protect your data from common causes of data loss.',
-    excerptAr: 'نصائح عملية وأفضل الممارسات لحماية بياناتك من الأسباب الشائعة لفقدان البيانات.',
-    category: 'tips',
-    image: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/e793af4e1_Back-up-your-devices.jpg',
-    readTime: 5,
-    date: '2024-01-01'
-  },
-  {
-    id: 8,
-    title: 'What to Do When RAID Server Fails?',
-    titleAr: 'ماذا تفعل عندما يفشل خادم RAID؟',
-    excerpt: 'Emergency steps to take when your RAID array fails, and common mistakes to avoid.',
-    excerptAr: 'خطوات الطوارئ التي يجب اتخاذها عندما يفشل مصفوفة RAID الخاصة بك، والأخطاء الشائعة التي يجب تجنبها.',
-    category: 'guide',
-    image: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/68769b3d3_SERVER.jpg',
-    readTime: 7,
-    date: '2023-12-28'
-  },
-  {
-    id: 9,
-    title: 'Ransomware & Malware Data Recovery: Can You Get Your Files Back?',
-    titleAr: '\u0627\u0633\u062a\u0639\u0627\u062f\u0629 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0645\u0646 \u0628\u0631\u0627\u0645\u062c \u0627\u0644\u0641\u062f\u064a\u0629 \u0648\u0627\u0644\u0628\u0631\u0627\u0645\u062c \u0627\u0644\u0636\u0627\u0631\u0629: \u0647\u0644 \u064a\u0645\u0643\u0646\u0643 \u0627\u0633\u062a\u0631\u062f\u0627\u062f \u0645\u0644\u0641\u0627\u062a\u0643\u061f',
-    excerpt: 'Ransomware encrypts your files and demands payment \u2014 but you may not need to pay. Learn how professional data recovery can retrieve your data without giving in to attackers.',
-    excerptAr: '\u0628\u0631\u0627\u0645\u062c \u0627\u0644\u0641\u062f\u064a\u0629 \u062a\u0634\u0641\u0631 \u0645\u0644\u0641\u0627\u062a\u0643 \u0648\u062a\u0637\u0644\u0628 \u062f\u0641\u0639 \u0641\u062f\u064a\u0629 \u2014 \u0644\u0643\u0646\u0643 \u0642\u062f \u0644\u0627 \u062a\u062d\u062a\u0627\u062c \u0644\u0644\u062f\u0641\u0639.',
-    category: 'guide',
-    image: 'https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&h=500&fit=crop',
-    readTime: 9,
-    date: '2024-02-10'
-  },
-  {
-    id: 10,
-    title: 'SSD Data Recovery: Why It\u2019s Different (And Harder) Than HDD',
-    titleAr: '\u0627\u0633\u062a\u0639\u0627\u062f\u0629 \u0628\u064a\u0627\u0646\u0627\u062a SSD: \u0644\u0645\u0627\u0630\u0627 \u062a\u062e\u062a\u0644\u0641 \u0639\u0646 HDD \u0648\u062a\u0635\u0639\u0628 \u0623\u0643\u062b\u0631',
-    excerpt: 'SSDs are faster and more durable \u2014 but when they fail, recovery is far more complex. Learn about TRIM, chip-off recovery, FTL reconstruction, and why you must act fast.',
-    excerptAr: '\u0645\u062d\u0631\u0643\u0627\u062a SSD \u0623\u0633\u0631\u0639 \u0648\u0623\u0643\u062b\u0631 \u0645\u062a\u0627\u0646\u0629 \u2014 \u0644\u0643\u0646 \u0639\u0646\u062f \u0641\u0634\u0644\u0647\u0627\u060c \u062a\u0643\u0648\u0646 \u0627\u0644\u0627\u0633\u062a\u0639\u0627\u062f\u0629 \u0623\u0643\u062b\u0631 \u062a\u0639\u0642\u064a\u062f\u064b\u0627 \u0628\u0643\u062b\u064a\u0631.',
-    category: 'guide',
-    image: 'https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=800&h=500&fit=crop',
-    readTime: 8,
-    date: '2024-03-05'
-  }
-];
+import { getBlogPosts } from '@/content';
 
 const categoryColors = {
   'guide': 'bg-blue-100 text-blue-700',
@@ -139,33 +25,29 @@ export default function Blog() {
   const { isRTL } = useLanguage();
   const [searchTerm, setSearchTerm] = useState('');
   const [activeCategory, setActiveCategory] = useState('all');
-  const [dbPosts, setDbPosts] = useState([]);
+  const [blogPosts, setBlogPosts] = useState([]);
 
   useEffect(() => {
-    base44.entities.BlogPost.filter({ published: true }, '-created_date', 200)
-      .then(posts => setDbPosts(posts || []))
-      .catch(() => setDbPosts([]));
+    getBlogPosts({ publishedOnly: true })
+      .then((list) =>
+        setBlogPosts(
+          list.map((p) => ({
+            id: p.slug || p.id,
+            slug: p.slug,
+            title: p.title,
+            titleAr: p.title_ar || p.title,
+            excerpt: p.excerpt || '',
+            excerptAr: p.excerpt_ar || p.excerpt || '',
+            category: p.category,
+            image: p.featured_image || '',
+            readTime: p.read_time || 5,
+            date: (p.created_date || '').split('T')[0] || '',
+            featured: !!p.featured,
+          })),
+        ),
+      )
+      .catch(() => setBlogPosts([]));
   }, []);
-
-  // Merge: DB posts first, then static posts not already in DB (by title match)
-  const dbTitles = new Set(dbPosts.map(p => p.title?.toLowerCase()));
-  const filteredStatic = staticBlogPosts.filter(p => !dbTitles.has(p.title?.toLowerCase()));
-  const blogPosts = [
-    ...dbPosts.map(p => ({
-      id: p.id,         // UUID string — used as ?id=<slug> for routing
-      slug: p.slug,
-      title: p.title,
-      titleAr: p.title_ar || p.title,
-      excerpt: p.excerpt || p.content?.split('\n').find(l => l.trim() && !l.startsWith('#'))?.slice(0, 200) || '',
-      excerptAr: p.excerpt_ar || p.excerpt || '',
-      category: p.category,
-      image: p.featured_image || '',
-      readTime: p.read_time || 5,
-      date: p.created_date?.split('T')[0] || '',
-      fromDb: true,
-    })),
-    ...filteredStatic,
-  ];
 
   // SEO: Update page metadata
   React.useEffect(() => {
@@ -236,7 +118,7 @@ export default function Blog() {
   });
 
   const featuredPost = blogPosts.find(post => post.featured);
-  const regularPosts = filteredBlogPosts.filter(post => !post.featured || post.fromDb);
+  const regularPosts = filteredBlogPosts.filter((post) => !post.featured);
 
   // Generate Blog List Schema.org structured data for SEO
   const blogListSchema = {
@@ -430,7 +312,7 @@ export default function Blog() {
                     </span>
                   </div>
 
-                  <Link to={createPageUrl(`BlogPost?id=${featuredPost.fromDb ? featuredPost.id : featuredPost.id}`)} className="hover:text-blue-600 transition-colors">
+                  <Link to={createPageUrl(`BlogPost?id=${featuredPost.id}`)} className="hover:text-blue-600 transition-colors">
                     <h3 className="text-3xl font-bold text-gray-900 mb-4 group-hover:text-blue-600 transition-colors">
                       {isRTL ? featuredPost.titleAr : featuredPost.title}
                     </h3>

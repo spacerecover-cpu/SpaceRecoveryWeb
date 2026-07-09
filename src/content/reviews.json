@@ -1,0 +1,47 @@
+[
+  {
+    "id": "6a3c2a03b466c3a9c48dad03",
+    "customer_name": "سعيد جمعه",
+    "rating": 5,
+    "review_text": "They were able to recover all my lost files from my damaged external hard drive, including all my family photos and personal documents, which were very important to me.\n\nThe service was excellent from start to finish. The process was professional and organized, and the staff were incredibly friendly and helpful. I should also mention that they kept me updated on the recovery process without me having to contact them or follow up. The service was top-notch.\n\nWithout a doubt, the best data recovery company in Oman. Thank you all! 🙏",
+    "review_date": "2026-06-23",
+    "source": "Google",
+    "is_featured": true
+  },
+  {
+    "id": "6a3c256ca2e2e21b4cfcfc11",
+    "customer_name": "Abdullah Alkindi",
+    "rating": 5,
+    "review_text": "Excellent service and very professional, courteous treatment from the staff. My data was recovered quickly and professionally. Thank you for your honesty and care — a great experience, and I highly recommend dealing with you.",
+    "review_date": "2026-05-21",
+    "source": "Google",
+    "is_featured": true
+  },
+  {
+    "id": "6a3c224e174dcea686bdb495",
+    "customer_name": "Aymeric",
+    "rating": 5,
+    "review_text": "Highly professional team. I left them two damaged HDDs while on a business trip in Oman last November. The process took a while, but they managed to recover all my data a few months later. Being based in Europe, I really appreciated the option to pay via PayPal and receive the data remotely. I’m extremely relieved to have it all back — you can absolutely trust them.",
+    "review_date": "2026-05-06",
+    "source": "Google",
+    "is_featured": true
+  },
+  {
+    "id": "6a3c26243609bac46cce6233",
+    "customer_name": "Fatma Hassan",
+    "rating": 5,
+    "review_text": "My iPhone died after overheating and even Apple said it couldn’t be fixed. Space Data Recovery was able to recover all my important photos. If your phone stops working, don’t waste time going to random repair shops, just go straight to Space Data Recovery. They are true experts in this field and they really know what they’re doing and they keep your data completely private. Highly recommended!",
+    "review_date": "2025-12-18",
+    "source": "Google",
+    "is_featured": true
+  },
+  {
+    "id": "6a3c25c73781e596f9c0ce64",
+    "customer_name": "Tirumala Reddy",
+    "rating": 5,
+    "review_text": "Our office raid server failed and we thought the data was gone forever. Space Data Recovery restored everything. Extremely knowledgeable team with an advanced data recovery lab facility in Azaiba. They also provided a proper NDA to ensure complete confidentiality of our company data. Highly professional and trustworthy service.",
+    "review_date": "2025-12-18",
+    "source": "Google",
+    "is_featured": true
+  }
+]

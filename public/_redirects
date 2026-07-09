@@ -1,0 +1,4 @@
+# SPA fallback: client-side (React Router) routes resolve to index.html.
+# Cloudflare Pages Functions (e.g. /api/contact) are matched BEFORE this rule,
+# and real static files (e.g. /images/*, /manifest.json) are served directly.
+/*    /index.html   200

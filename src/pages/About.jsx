@@ -9,10 +9,10 @@ import {
 } from 'lucide-react';
 
 const labPhotos = [
-  { url: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/79319e02e_2020_11_14_20_04_IMG_7596.jpg', caption: 'ISO Certified Laboratory', captionAr: 'مختبر معتمد ISO' },
-  { url: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/46200ac4d_2020_11_19_19_45_IMG_7983.jpg', caption: 'Class 100 Clean Room', captionAr: 'غرفة نظيفة الدرجة 100' },
-  { url: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/972a696b2_10521C82-1C44-4E92-BF9E-284DACFC804F.jpg', caption: 'PC-3000 Recovery System', captionAr: 'نظام PC-3000 للاسترداد' },
-  { url: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/aaf9181e9_SRSERVR.jpg', caption: 'Professional Recovery Engineers', captionAr: 'مهندسو الاسترداد المحترفون' },
+  { url: '/images/79319e02e_2020_11_14_20_04_IMG_7596.jpg', caption: 'ISO Certified Laboratory', captionAr: 'مختبر معتمد ISO' },
+  { url: '/images/46200ac4d_2020_11_19_19_45_IMG_7983.jpg', caption: 'Class 100 Clean Room', captionAr: 'غرفة نظيفة الدرجة 100' },
+  { url: '/images/972a696b2_10521C82-1C44-4E92-BF9E-284DACFC804F.jpg', caption: 'PC-3000 Recovery System', captionAr: 'نظام PC-3000 للاسترداد' },
+  { url: '/images/aaf9181e9_SRSERVR.jpg', caption: 'Professional Recovery Engineers', captionAr: 'مهندسو الاسترداد المحترفون' },
 ];
 import { Button } from '@/components/ui/button';
 import { createPageUrl } from '@/utils';
@@ -118,7 +118,7 @@ export default function About() {
       ogImage.setAttribute('property', 'og:image');
       document.head.appendChild(ogImage);
     }
-    ogImage.setAttribute('content', 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/17a50ea85_SpaceRecoveryLogoBlue.png');
+    ogImage.setAttribute('content', '/images/17a50ea85_SpaceRecoveryLogoBlue.png');
   }, []);
 
   const schemaData = {

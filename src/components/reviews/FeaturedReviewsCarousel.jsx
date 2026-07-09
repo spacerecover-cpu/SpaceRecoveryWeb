@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { Star, ChevronLeft, ChevronRight, ExternalLink, Quote, Loader2 } from 'lucide-react';
 import { useLanguage } from '../common/LanguageContext';
-import { base44 } from '@/api/base44Client';
+import { getReviews } from '@/content';
 import { format } from 'date-fns';
 
 const GOOGLE_REVIEWS_URL =
@@ -117,11 +117,7 @@ export default function FeaturedReviewsCarousel() {
     let mounted = true;
     const load = async () => {
       try {
-        const items = await base44.entities.Review.filter(
-          { is_featured: true },
-          '-review_date',
-          20
-        );
+        const items = await getReviews({ featuredOnly: true });
         if (mounted) setReviews(items || []);
       } catch {
         if (mounted) setReviews([]);

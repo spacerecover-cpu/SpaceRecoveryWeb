@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 
 export const BASE_URL = 'https://www.spacedatarecovery.com';
 export const SITE_NAME = 'Space Data Recovery';
-export const DEFAULT_OG_IMAGE = 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/17a50ea85_SpaceRecoveryLogoBlue.png';
+export const DEFAULT_OG_IMAGE = '/images/17a50ea85_SpaceRecoveryLogoBlue.png';
 
 export function setMeta(attr, key, content) {
   if (!content) return;

@@ -5,7 +5,7 @@ import { useLanguage } from '../common/LanguageContext';
 
 const labPhotos = [
   {
-    url: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/fa19e701b_2020_10_11_15_47_IMG_4483.jpg',
+    url: '/images/fa19e701b_2020_10_11_15_47_IMG_4483.jpg',
     caption: 'Clean Room Lab',
     captionAr: 'غرفة نظيفة',
   },

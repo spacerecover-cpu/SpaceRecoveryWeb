@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Calendar, Clock, ArrowRight, Newspaper, ChevronLeft, ChevronRight } from 'lucide-react';
 import { createPageUrl } from '@/utils';
-import { base44 } from '@/api/base44Client';
+import { getBlogPosts } from '@/content';
 import { useLanguage } from '../common/LanguageContext';
 
 const categoryStyles = {
@@ -21,7 +21,7 @@ const fallbackPosts = [
     excerpt: 'Understanding the importance of ISO-certified clean room environments for successful data recovery.',
     excerptAr: 'فهم أهمية بيئات الغرف النظيفة المعتمدة من ISO لاستعادة البيانات.',
     category: 'guide',
-    image: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/fa19e701b_2020_10_11_15_47_IMG_4483.jpg',
+    image: '/images/fa19e701b_2020_10_11_15_47_IMG_4483.jpg',
     readTime: 5,
     date: '2024-01-15',
   },
@@ -43,7 +43,7 @@ const fallbackPosts = [
     excerpt: 'Monolithic SD card recovery techniques and how we retrieve data from cards with no visible damage.',
     excerptAr: 'تقنيات استعادة بطاقة SD المتجانبة.',
     category: 'case-study',
-    image: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/ae4dd15ef_SpiderNeelde.jpg',
+    image: '/images/ae4dd15ef_SpiderNeelde.jpg',
     readTime: 6,
     date: '2024-01-10',
   },
@@ -68,7 +68,7 @@ export default function RecentBlogPosts() {
   }, []);
 
   useEffect(() => {
-    base44.entities.BlogPost.filter({ published: true }, '-created_date', 12)
+    getBlogPosts({ publishedOnly: true, limit: 12 })
       .then(dbPosts => {
         if (dbPosts && dbPosts.length > 0) {
           setPosts(dbPosts.map(p => ({

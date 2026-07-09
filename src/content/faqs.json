@@ -1,0 +1,191 @@
+[
+  {
+    "id": "692c7c8fcfbe96c7e41d815d",
+    "question": "What is your No Data - No Fee policy?",
+    "question_ar": "ما هي سياسة لا بيانات - لا رسوم؟",
+    "answer": "Our No Data - No Fee guarantee means you only pay if we successfully recover your data. If we cannot recover your important files, you pay nothing. This ensures you have zero financial risk.",
+    "answer_ar": "ضماننا لا بيانات - لا رسوم يعني أنك تدفع فقط إذا نجحنا في استعادة بياناتك. إذا لم نتمكن من استعادة ملفاتك المهمة، فلن تدفع شيئًا.",
+    "category": "pricing",
+    "order": 1
+  },
+  {
+    "id": "693353de035701ff5c98e1c5",
+    "question": "Can we recover deleted data from the latest smartphone devices?",
+    "question_ar": null,
+    "answer": "Recovering deleted data from the latest smartphone devices (both Android and iOS) is significantly more challenging than older models, but it can sometimes be possible. Modern smartphones employ advanced encryption, secure boot processes, and TRIM commands that make data recovery very difficult. However, in certain scenarios (e.g., logical deletion before data is overwritten, specific software vulnerabilities, or physical chip-off methods for older/specific models), partial or full recovery might be achieved by specialized digital forensics experts. Success largely depends on the device model, operating system version, the type of data, and how quickly recovery attempts are initiated after deletion.",
+    "answer_ar": null,
+    "category": "data-recovery",
+    "order": 1
+  },
+  {
+    "id": "693353de035701ff5c98e1c6",
+    "question": "How do I get my recovered data?",
+    "question_ar": "كيف أحصل على بياناتي المستردة؟",
+    "answer": "Once your data has been successfully recovered and verified, we will provide it to you on a new, secure storage device. Please note that this new storage device is available at an additional cost, or you may submit an empty, functional storage device of suitable capacity. The recovered data will be organized and presented in a clear, accessible format. We can also arrange for secure encrypted transfer or provide options for cloud storage, depending on your preference and the volume of data. You will be able to review and confirm the integrity of your data before final delivery.",
+    "answer_ar": "بمجرد استرداد بياناتك بنجاح والتحقق منها، سنقدمها لك على جهاز تخزين جديد وآمن. يرجى ملاحظة أن جهاز التخزين الجديد هذا متاح بتكلفة إضافية، أو يمكنك تقديم جهاز تخزين فارغ وعملي بسعة مناسبة. سيتم تنظيم البيانات المستردة وتقديمها بتنسيق واضح وسهل الوصول إليه. يمكننا أيضًا ترتيب نقل آمن ومشفر أو توفير خيارات للتخزين السحابي، اعتمادًا على تفضيلاتك وحجم البيانات. ستتمكن من مراجعة وتأكيد سلامة بياناتك قبل التسليم النهائي.",
+    "category": "general-process",
+    "order": 1
+  },
+  {
+    "id": "693353de035701ff5c98e1c3",
+    "question": "Why is data recovery expensive?",
+    "question_ar": null,
+    "answer": "Data recovery can be expensive due to several factors:\n\n**Specialized Expertise:**\nIt requires highly trained engineers with years of experience in various data storage technologies and failure modes.\n\n**Specialized Equipment:**\nState-of-the-art tools, including cleanroom facilities, specialized hardware (like PC-3000 or MRT), and proprietary software, are necessary. These tools are very costly to acquire and maintain.\n\n**Time-Consuming Process:**\nEach case is unique and can take many hours or even days of meticulous work.\n\n**Research & Development:**\nThe field constantly evolves, requiring continuous investment in R&D to develop new techniques for emerging storage devices and failure types.\n\n**Donor Parts:**\nFor mechanical failures, compatible donor parts (e.g., read/write heads, PCBs) are often needed, which can be difficult and expensive to source.\n\n**High Success Rate & No Data - No Fee Policy:**\nReputable companies often operate on a 'no data, no fee' basis, meaning they only get paid if they successfully recover your data. This model requires them to factor in the cost of unsuccessful attempts into their pricing.",
+    "answer_ar": "يمكن أن تكون استعادة البيانات مكلفة بسبب عدة عوامل:\n\n**الخبرة المتخصصة:**\nتتطلب مهندسين مدربين تدريباً عالياً مع سنوات من الخبرة في تقنيات التخزين المختلفة وأنماط الفشل.\n\n**المعدات المتخصصة:**\nالأدوات الحديثة، بما في ذلك مرافق الغرفة النظيفة، والأجهزة المتخصصة (مثل PC-3000 أو MRT)، والبرامج الخاصة، ضرورية. هذه الأدوات باهظة التكلفة للغاية للحصول عليها وصيانتها.\n\n**عملية تستغرق وقتًا طويلاً:**\nكل حالة فريدة من نوعها ويمكن أن تستغرق عدة ساعات أو حتى أيام من العمل الدقيق.\n\n**البحث والتطوير:**\nيتطور المجال باستمرار، مما يتطلب استثمارًا مستمرًا في البحث والتطوير لتطوير تقنيات جديدة لأجهزة التخزين الناشئة وأنواع الفشل.\n\n**قطع الغيار المانحة:**\nبالنسبة للأعطال الميكانيكية، غالبًا ما تكون هناك حاجة إلى قطع غيار متوافقة (مثل رؤوس القراءة/الكتابة، لوحات PCB)، والتي يمكن أن يكون من الصعب ومكلف الحصول عليها.\n\n**معدل نجاح عالٍ وسياسة عدم وجود بيانات - عدم وجود رسوم:**\nغالبًا ما تعمل الشركات ذات السمعة الطيبة على أساس \"لا بيانات، لا رسوم\"، مما يعني أنها تحصل على أموال فقط إذا نجحت في استعادة بياناتك. يتطلب هذا النموذج منهم أخذ تكلفة المحاولات غير الناجحة في الاعتبار في تسعيرهم.",
+    "category": "pricing",
+    "order": 1
+  },
+  {
+    "id": "693353de035701ff5c98e1bd",
+    "question": "What is head replacement data recovery?",
+    "question_ar": "ما هو استرداد البيانات باستبدال الرأس؟",
+    "answer": "Head replacement data recovery is a highly specialized and delicate process used for hard disk drives (HDDs) that have suffered mechanical failure, specifically involving the read/write heads. In this procedure, skilled technicians in a cleanroom environment carefully open the faulty hard drive, identify the damaged read/write heads, and replace them with working heads from a compatible donor drive. This allows access to the platters to image the data. It's a complex process requiring precision tools and expertise to avoid further damage to the data.",
+    "answer_ar": "استرداد البيانات باستبدال الرأس هو عملية متخصصة ودقيقة للغاية تستخدم لمحركات الأقراص الصلبة (HDD) التي عانت من فشل ميكانيكي، خاصة فيما يتعلق برؤوس القراءة/الكتابة. في هذا الإجراء، يقوم الفنيون المهرة في بيئة الغرفة النظيفة بفتح القرص الصلب المعطل بعناية، وتحديد رؤوس القراءة/الكتابة التالفة، واستبدالها برؤوس عاملة من قرص مانح متوافق. هذا يسمح بالوصول إلى الأقراص لنسخ البيانات. إنها عملية معقدة تتطلب أدوات دقيقة وخبرة لتجنب المزيد من الضرر للبيانات.",
+    "category": "hdd-recovery",
+    "order": 1
+  },
+  {
+    "id": "693353de035701ff5c98e1c7",
+    "question": "Can I use the drive or device after recovery?",
+    "question_ar": "هل يمكنني استخدام القرص أو الجهاز بعد الاسترداد؟",
+    "answer": "In most data recovery cases, especially those involving physical damage or internal component failure, the original drive or device cannot be reliably used after recovery. The recovery process often involves intricate physical manipulations, component replacements, or direct access to platters/chips, which can further compromise the device's stability. Our primary focus is on data extraction, not device repair. Therefore, we highly recommend transferring your recovered data to a new, healthy storage medium and replacing the original failed device to prevent future data loss.",
+    "answer_ar": "في معظم حالات استعادة البيانات، خاصة تلك التي تنطوي على تلف مادي أو فشل مكونات داخلية، لا يمكن استخدام القرص أو الجهاز الأصلي بشكل موثوق بعد الاسترداد. غالبًا ما تتضمن عملية الاسترداد معالجات مادية معقدة أو استبدال مكونات أو الوصول المباشر إلى الأقراص/الشرائح، مما قد يعرض استقرار الجهاز للخطر بشكل أكبر. تركيزنا الأساسي هو على استخراج البيانات، وليس إصلاح الجهاز. لذلك، نوصي بشدة بنقل بياناتك المستردة إلى وسيط تخزين جديد وصحي واستبدال الجهاز الأصلي الفاشل لمنع فقدان البيانات في المستقبل.",
+    "category": "general-process",
+    "order": 2
+  },
+  {
+    "id": "692c7c8fcfbe96c7e41d815e",
+    "question": "How long does data recovery take?",
+    "question_ar": "كم من الوقت تستغرق استعادة البيانات؟",
+    "answer": "Recovery time varies depending on the complexity. Simple logical recoveries may take 24-48 hours, while complex mechanical failures can take 3-10 business days. We provide time estimates after initial evaluation.",
+    "answer_ar": "يختلف وقت الاسترداد حسب التعقيد. قد تستغرق عمليات الاسترداد البسيطة 24-48 ساعة، بينما يمكن أن تستغرق الأعطال الميكانيكية 3-10 أيام عمل.",
+    "category": "general",
+    "order": 2
+  },
+  {
+    "id": "693353de035701ff5c98e1be",
+    "question": "How can we recover data from dead SD Card? (Monolithic data recovery)",
+    "question_ar": "كيف يمكننا استعادة البيانات من بطاقة SD الميتة؟ (استعادة البيانات الأحادية)",
+    "answer": "Data recovery from dead SD cards, especially monolithic ones (where the controller and flash memory are integrated into a single chip), involves specialized 'monolithic data recovery' techniques. This typically includes: Chip-off (for non-monolithic): Desoldering the NAND flash memory chip from the PCB and reading its raw data. Monolithic Reconstruction: For monolithic devices, technicians directly access the internal data lines using tiny probes and microscopes. They then extract the raw data, bypass the damaged controller, and virtually reconstruct the file system using specialized software and algorithms. This is an extremely intricate process requiring micro-soldering skills and deep knowledge of flash memory architecture.",
+    "answer_ar": "استعادة البيانات من بطاقات SD الميتة، خاصة الأحادية (حيث يتم دمج وحدة التحكم وذاكرة الفلاش في شريحة واحدة)، تتضمن تقنيات متخصصة 'استعادة البيانات الأحادية'. يشمل ذلك عادةً: فصل الشريحة (للأجهزة غير الأحادية): فك لحام شريحة ذاكرة NAND من اللوحة المطبوعة وقراءة بياناتها الأولية. إعادة البناء الأحادي: بالنسبة للأجهزة الأحادية، يصل الفنيون مباشرة إلى خطوط البيانات الداخلية باستخدام مجسات دقيقة ومجاهر. ثم يستخرجون البيانات الأولية، ويتجاوزون وحدة التحكم التالفة، ويعيدون بناء نظام الملفات افتراضيًا باستخدام برامج وخوارزميات متخصصة. هذه عملية معقدة للغاية تتطلب مهارات اللحام الدقيق ومعرفة عميقة ببنية ذاكرة الفلاش.",
+    "category": "memory-card-recovery",
+    "order": 2
+  },
+  {
+    "id": "693353de035701ff5c98e1c4",
+    "question": "What does an In-lab data recovery typically cost?",
+    "question_ar": null,
+    "answer": "The cost of in-lab data recovery varies significantly depending on several factors, including the type of device (HDD, SSD, mobile, RAID, etc.), the nature and severity of the damage (logical, mechanical, electronic, firmware), the complexity of the recovery process, and the amount of data to be recovered. We provide a transparent evaluation process: after receiving your device, our experts perform a thorough diagnostic to assess the damage and determine the feasibility and estimated cost of recovery. We operate on a 'no data, no fee' policy for many cases, meaning you only pay if we successfully recover your critical data. We will provide you with a detailed quote before proceeding with any recovery work.",
+    "answer_ar": null,
+    "category": "pricing",
+    "order": 2
+  },
+  {
+    "id": "693353de035701ff5c98e1c8",
+    "question": "Is data always recoverable?",
+    "question_ar": "هل البيانات قابلة للاسترداد دائمًا؟",
+    "answer": "We cannot guarantee 100% data recovery from any failed device, as the extent of damage and the nature of data loss are unique to each case. We will only know the precise recovery percentage once we complete the diagnostic and recovery attempt. Our dedicated engineers will do their utmost to retrieve all possible recoverable data and achieve the best possible result for you. After the recovery process, you will have the opportunity to test and verify the recovered data to ensure your most important files are in good condition before any payment is required. Our primary goal is always to recover your critical files and as much other data as possible, in the best condition.",
+    "answer_ar": "لا يمكننا ضمان استرداد البيانات بنسبة 100٪ من أي جهاز فاشل، حيث أن مدى الضرر وطبيعة فقدان البيانات فريدة لكل حالة. سنعرف فقط نسبة الاسترداد الدقيقة بمجرد إكمال التشخيص ومحاولة الاسترداد. سيبذل مهندسونا المتفانون قصارى جهدهم لاسترداد جميع البيانات القابلة للاسترداد وتحقيق أفضل نتيجة ممكنة لك. بعد عملية الاسترداد، ستتاح لك الفرصة لاختبار والتحقق من البيانات المستردة للتأكد من أن ملفاتك الأكثر أهمية في حالة جيدة قبل طلب أي دفع. هدفنا الأساسي هو دائمًا استرداد ملفاتك الحرجة وأكبر قدر ممكن من البيانات الأخرى، في أفضل حالة.",
+    "category": "general-process",
+    "order": 3
+  },
+  {
+    "id": "693353de035701ff5c98e1bf",
+    "question": "Are you able to recover data from a dead or water-damaged smartphone?",
+    "question_ar": "هل يمكنكم استعادة البيانات من هاتف ذكي ميت أو تالف بالماء؟",
+    "answer": "Yes, recovering data from a dead or water-damaged smartphone is often possible, even if the device appears completely unresponsive. The approach depends on the extent of the damage: Minor Damage/Logical Issues: For devices with minor damage or software issues, traditional data extraction methods might be used after repairing the power circuit or resolving software glitches. Water Damage: For water-damaged phones, immediate action is crucial. Technicians will clean the corroded components, dry the device, and attempt to bring it back to a state where data can be extracted. Severe Damage/Full Board Swap: In cases of severe physical damage, such as a completely dead motherboard or extensive component failure, a 'full board swap' or 'component-level repair' might be performed. This involves carefully migrating critical components (like the CPU, NAND flash memory, and sometimes RAM) containing your data from the damaged board to a working donor board. This is a highly advanced technique requiring micro-soldering expertise and specialized tools.",
+    "answer_ar": "نعم، غالبًا ما يكون استرداد البيانات من هاتف ذكي ميت أو تالف بالماء ممكنًا، حتى لو بدا الجهاز غير مستجيب تمامًا. يعتمد النهج على مدى الضرر:\n\nضرر طفيف/مشاكل منطقية: بالنسبة للأجهزة ذات الضرر الطفيف أو مشاكل البرامج، قد يتم استخدام طرق استخراج البيانات التقليدية بعد إصلاح دائرة الطاقة أو حل مشاكل البرامج.\n\nضرر المياه: بالنسبة للهواتف المتضررة من الماء، فإن اتخاذ إجراء فوري أمر بالغ الأهمية. سيقوم الفنيون بتنظيف المكونات المتآكلة، وتجفيف الجهاز، ومحاولة إعادته إلى حالة يمكن فيها استخراج البيانات.\n\nضرر شديد/استبدال اللوحة الكامل: في حالات الضرر المادي الشديد، مثل اللوحة الأم الميتة تماماً أو فشل المكونات الواسع، قد يتم إجراء 'استبدال اللوحة الكامل' أو 'إصلاح على مستوى المكونات'. يتضمن ذلك نقل المكونات الحرجة بعناية (مثل المعالج، وذاكرة NAND الفلاش، وأحياناً RAM) التي تحتوي على بياناتك من اللوحة التالفة إلى لوحة مانحة عاملة. هذه عملية متقدمة للغاية وحساسة تتطلب معدات دقيقة وخبرة واسعة.",
+    "category": "advanced-recovery",
+    "order": 3
+  },
+  {
+    "id": "6933592425c2070609c3cb9c",
+    "question": "What types of devices do you recover data from?",
+    "question_ar": "ما أنواع الأجهزة التي تستعيدون البيانات منها؟",
+    "answer": "We recover data from all storage media including:\n\n- HDDs (Hard Disk Drives)\n- SSDs (Solid State Drives)\n- RAID servers\n- NAS devices\n- Memory cards (SD, microSD, CF, etc.)\n- USB drives\n- Mobile phones (Android & iOS)\n- Tablets\n- Laptops\n- Desktops\n- CCTV/DVR systems\n- Cameras\n- And more",
+    "answer_ar": "نستعيد البيانات من جميع وسائط التخزين بما في ذلك:\n\n- أقراص HDD (محركات الأقراص الصلبة)\n- أقراص SSD (محركات الأقراص ذات الحالة الصلبة)\n- خوادم RAID\n- أجهزة NAS\n- بطاقات الذاكرة (SD، microSD، CF، إلخ)\n- محركات USB\n- الهواتف المحمولة (Android و iOS)\n- الأجهزة اللوحية\n- أجهزة الكمبيوتر المحمولة\n- أجهزة الكمبيوتر المكتبية\n- أنظمة CCTV/DVR\n- الكاميرات\n- والمزيد",
+    "category": "general-services",
+    "order": 3
+  },
+  {
+    "id": "692c7c8fcfbe96c7e41d815f",
+    "question": "What are your working hours?",
+    "question_ar": "ما هي ساعات العمل؟",
+    "answer": "We are open Sunday to Thursday from 9:00 AM to 8:00 PM, Saturday from 10:00 AM to 8:00 PM. We are closed on Fridays and public holidays. For emergencies, we are available 24/7.",
+    "answer_ar": "نحن مفتوحون من الأحد إلى الخميس من 9 صباحًا إلى 8 مساءً، والسبت من 10 صباحًا إلى 8 مساءً. مغلقون يوم الجمعة والعطلات. للطوارئ، متاحون 24/7.",
+    "category": "general",
+    "order": 3
+  },
+  {
+    "id": "693353de035701ff5c98e1c0",
+    "question": "Can we recover data from locked iPhones / unavailable iPhones?",
+    "question_ar": "هل يمكننا استعادة البيانات من أجهزة iPhone المقفلة / غير المتاحة؟",
+    "answer": "Recovering data from locked or unavailable iPhones is one of the most challenging and expensive data recovery scenarios due to Apple's robust security features. Here's what you need to know:\n\n**The Challenge:**\nIn most cases, if an iPhone is truly locked or unavailable and the passcode is unknown, data recovery is extremely difficult, if not impossible, without the original passcode.\n\n**iOS Security:**\nModern iOS versions are designed to protect user data fiercely. After a certain number of incorrect passcode attempts, the device can become permanently disabled or erase its data, preventing unauthorized access.\n\n**Encrypted Data:**\nAll user data on iPhones is encrypted. Without the passcode, the encryption key cannot be accessed, rendering the data unreadable.\n\n**Hardware Restrictions:**\nApple's hardware design, including the Secure Enclave, makes it very difficult to bypass the lock screen or extract data directly from the NAND flash memory without the device's unique encryption keys, which are tied to the passcode.\n\n**Recovery Process:**\nRestoring data from a locked iPhone is a complex and expensive process. There is no standard feasible solution for this issue; the only possible way is to find the unlock code using advanced equipment and tools. This is not a standard process and requires a significant amount of money and time.\n\n**Cost & Duration:**\nOnly a few digital forensic and data recovery labs in the world can perform this, and the cost is very expensive. The duration depends heavily on the passcode length and iOS version, typically taking a minimum of 1-3 months.\n\n**Conclusion:**\nFor most users, if the iPhone is locked and the passcode is forgotten or the device is unavailable, data recovery is generally not feasible. Your best chance is usually through an iCloud or iTunes backup if one exists.",
+    "answer_ar": "تعد استعادة البيانات من أجهزة iPhone المقفلة أو غير المتاحة من أصعب وأغلى سيناريوهات استعادة البيانات نظرًا لميزات الأمان القوية من Apple. إليك ما تحتاج لمعرفته:\n\n**التحدي:**\nفي معظم الحالات، إذا كان جهاز iPhone مقفلاً أو غير متاح حقًا ورمز المرور غير معروف، فإن استعادة البيانات تكون صعبة للغاية، إن لم تكن مستحيلة، بدون رمز المرور الأصلي.\n\n**أمان iOS:**\nتم تصميم إصدارات iOS الحديثة لحماية بيانات المستخدم بشدة. بعد عدد معين من محاولات رمز المرور غير الصحيحة، يمكن أن يصبح الجهاز معطلاً بشكل دائم أو يمسح بياناته، مما يمنع الوصول غير المصرح به.\n\n**البيانات المشفرة:**\nجميع بيانات المستخدم على أجهزة iPhone مشفرة. بدون رمز المرور، لا يمكن الوصول إلى مفتاح التشفير، مما يجعل البيانات غير قابلة للقراءة.\n\n**قيود الأجهزة:**\nيجعل تصميم أجهزة Apple، بما في ذلك Secure Enclave، من الصعب جدًا تجاوز شاشة القفل أو استخراج البيانات مباشرة من ذاكرة NAND Flash دون مفاتيح التشفير الفريدة للجهاز، والتي ترتبط برمز المرور.\n\n**عملية الاستعادة:**\nتعد استعادة البيانات من جهاز iPhone مقفل عملية معقدة ومكلفة. لا يوجد حل عملي قياسي لهذه المشكلة؛ الطريقة الوحيدة الممكنة هي العثور على رمز إلغاء القفل باستخدام معدات وأدوات متقدمة. هذه ليست عملية قياسية وتتطلب قدرًا كبيرًا من المال والوقت.\n\n**التكلفة والمدة:**\nعدد قليل فقط من مختبرات الطب الشرعي الرقمي واستعادة البيانات في العالم يمكنها القيام بذلك، والتكلفة باهظة للغاية. تعتمد المدة بشكل كبير على طول رمز المرور وإصدار iOS، وعادة ما تستغرق 1-3 أشهر كحد أدنى.\n\n**الخلاصة:**\nبالنسبة لمعظم المستخدمين، إذا كان جهاز iPhone مقفلاً وتم نسيان رمز المرور أو كان الجهاز غير متاح، فإن استعادة البيانات ليست ممكنة بشكل عام. أفضل فرصة لك عادة ما تكون من خلال نسخة احتياطية على iCloud أو iTunes إذا كانت موجودة.",
+    "category": "mobile-recovery",
+    "order": 4
+  },
+  {
+    "id": "693353de035701ff5c98e1c9",
+    "question": "What happens if the data is unrecoverable?",
+    "question_ar": "ماذا يحدث إذا كانت البيانات غير قابلة للاسترداد؟",
+    "answer": "In some cases, your equipment may have suffered significant damage, rendering your data unrecoverable. If, after our comprehensive in-lab diagnostic and recovery attempt, your data is deemed unrecoverable, our obligation to provide one (1) in-lab data recovery attempt is considered fulfilled. While we always strive for successful recovery, in such instances, you are free to consider alternative service providers at your own expense. We will communicate the findings transparently.",
+    "answer_ar": "في بعض الحالات، قد تكون معداتك قد تعرضت لأضرار كبيرة، مما يجعل بياناتك غير قابلة للاسترداد. إذا كانت بياناتك، بعد التشخيص الشامل في المختبر ومحاولة الاسترداد، تُعتبر غير قابلة للاسترداد، فإن التزامنا بتوفير محاولة واحدة (1) لاستعادة البيانات في المختبر يُعتبر مستوفى. بينما نسعى دائمًا لاسترداد ناجح، في مثل هذه الحالات، أنت حر في النظر في مقدمي خدمات بديلين على نفقتك الخاصة. سنقوم بتوصيل النتائج بشفافية.",
+    "category": "general-process",
+    "order": 4
+  },
+  {
+    "id": "693353de035701ff5c98e1c1",
+    "question": "Is it possible to recover data from a BitLocker encrypted drive?",
+    "question_ar": "هل من الممكن استعادة البيانات من محرك أقراص مشفر بتقنية BitLocker؟",
+    "answer": "Recovering data from a BitLocker encrypted drive is possible, but its success heavily depends on access to the correct decryption key or password. If you provide the password or recovery key, our experts can often decrypt and recover the data, even if the drive has logical issues. However, if the BitLocker encryption is user-defined and the password or recovery key is unknown or lost, direct data recovery without this information is not possible. While some specialized advanced tools exist that can sometimes bypass or brute-force certain encryption types on generic models, this is a highly complex, time-consuming, and extremely expensive process that is not guaranteed.",
+    "answer_ar": "من الممكن استعادة البيانات من محرك أقراص مشفر بتقنية BitLocker، ولكن نجاحها يعتمد بشكل كبير على الوصول إلى مفتاح فك التشفير أو كلمة المرور الصحيحة. إذا قمت بتوفير كلمة المرور أو مفتاح الاستعادة، يمكن لخبرائنا غالبًا فك تشفير البيانات واستعادتها، حتى لو كان المحرك يحتوي على مشكلات منطقية. ومع ذلك، إذا كان تشفير BitLocker معرفًا من قبل المستخدم وكلمة المرور أو مفتاح الاستعادة غير معروف أو مفقود، فإن استعادة البيانات المباشرة بدون هذه المعلومات غير ممكنة. بينما توجد بعض الأدوات المتقدمة المتخصصة التي يمكنها أحيانًا تجاوز أو كسر بعض أنواع التشفير بالقوة الغاشمة على النماذج العامة، فإن هذه عملية معقدة للغاية، وتستغرق وقتًا طويلاً، ومكلفة للغاية وغير مضمونة.",
+    "category": "encryption-recovery",
+    "order": 5
+  },
+  {
+    "id": "693353de035701ff5c98e1c2",
+    "question": "What do you mean by Donor drive or parts?",
+    "question_ar": "ماذا تقصدون بمحرك القرص البديل أو الأجزاء؟",
+    "answer": "A 'donor drive' refers to a fully functional hard drive or other storage device that is identical or highly compatible with a damaged drive. When a storage device experiences severe physical damage (e.g., a head crash in an HDD, or controller damage in an SSD), certain internal components might need to be replaced. For example, in an HDD, the read/write heads assembly or the PCB (Printed Circuit Board) might be swapped from a donor drive to the patient drive in a specialized cleanroom environment. The purpose of using donor parts is to make the damaged drive temporarily functional enough to allow our data recovery tools to access and image the data from its platters or flash memory.",
+    "answer_ar": "يشير \"محرك القرص البديل\" إلى محرك أقراص ثابت يعمل بكامل طاقته أو جهاز تخزين آخر مطابق أو متوافق للغاية مع محرك أقراص تالف. عندما يتعرض جهاز التخزين لتلف مادي شديد (مثل تعطل رؤوس القراءة/الكتابة في القرص الصلب HDD، أو تلف وحدة التحكم في القرص الصلب SSD)، قد تحتاج بعض المكونات الداخلية إلى الاستبدال. على سبيل المثال، في القرص الصلب HDD، قد يتم استبدال مجموعة رؤوس القراءة/الكتابة أو لوحة الدوائر المطبوعة (PCB) من محرك أقراص بديل إلى محرك الأقراص المريض في بيئة غرفة نظيفة متخصصة. الغرض من استخدام الأجزاء البديلة هو جعل محرك الأقراص التالف يعمل مؤقتًا بشكل كافٍ للسماح لأدوات استعادة البيانات لدينا بالوصول إلى البيانات وتصويرها من أقراصها أو ذاكرة الفلاش الخاصة بها.",
+    "category": "advanced-techniques",
+    "order": 6
+  },
+  {
+    "id": "6933592425c2070609c3cb9d",
+    "question": "Can you recover data from ransomware-encrypted files?",
+    "question_ar": "هل يمكنكم استعادة البيانات من الملفات المشفرة ببرامج الفدية؟",
+    "answer": "In many cases, yes. Our success depends on:\n\n- The type of ransomware variant\n- Whether decryption tools are available\n- The encryption method used\n\nWe have successfully recovered data from many ransomware variants. **Contact us immediately if you are affected** - the sooner we start, the better your chances of recovery.",
+    "answer_ar": "في كثير من الحالات، نعم. يعتمد نجاحنا على:\n\n- نوع متغير برنامج الفدية\n- ما إذا كانت أدوات فك التشفير متاحة\n- طريقة التشفير المستخدمة\n\nلقد نجحنا في استعادة البيانات من العديد من متغيرات برامج الفدية. **اتصل بنا على الفور إذا تأثرت** - كلما بدأنا مبكرًا، كانت فرص الاسترداد أفضل.",
+    "category": "encryption-recovery",
+    "order": 7
+  },
+  {
+    "id": "6933592425c2070609c3cb9e",
+    "question": "How do you ensure data privacy and security?",
+    "question_ar": "كيف تضمنون خصوصية البيانات وأمانها؟",
+    "answer": "We maintain strict confidentiality protocols:\n\n- All work is done in isolated environments\n- Staff sign NDAs (Non-Disclosure Agreements)\n- We follow GDPR-compliant data handling procedures\n- Your data is never shared with third parties\n- Secure data transfer and storage methods\n- Optional data destruction after successful recovery",
+    "answer_ar": "نحافظ على بروتوكولات سرية صارمة:\n\n- يتم تنفيذ جميع الأعمال في بيئات معزولة\n- يوقع الموظفون على اتفاقيات عدم الإفصاح (NDAs)\n- نتبع إجراءات التعامل مع البيانات المتوافقة مع GDPR\n- لا تتم مشاركة بياناتك أبدًا مع أطراف ثالثة\n- طرق نقل وتخزين البيانات الآمنة\n- إتلاف البيانات الاختياري بعد الاسترداد الناجح",
+    "category": "security-privacy",
+    "order": 11
+  },
+  {
+    "id": "6933592425c2070609c3cba0",
+    "question": "Do you offer secure data destruction services?",
+    "question_ar": "هل تقدمون خدمات إتلاف البيانات الآمنة؟",
+    "answer": "Yes, we offer certified data destruction services including:\n\n- **Secure Wiping:** DoD 5220.22-M standard compliant\n- **Physical Destruction:** Complete physical destruction of storage media\n- **Certificates of Destruction:** Provided for compliance purposes\n\nIdeal for organizations needing to dispose of sensitive data securely.",
+    "answer_ar": "نعم، نقدم خدمات إتلاف بيانات معتمدة بما في ذلك:\n\n- **المسح الآمن:** متوافق مع معيار DoD 5220.22-M\n- **التدمير المادي:** التدمير المادي الكامل لوسائط التخزين\n- **شهادات الإتلاف:** يتم توفيرها لأغراض الامتثال\n\nمثالي للمؤسسات التي تحتاج إلى التخلص من البيانات الحساسة بشكل آمن.",
+    "category": "security-privacy",
+    "order": 12
+  },
+  {
+    "id": "6933592425c2070609c3cb9f",
+    "question": "What digital forensics services do you offer?",
+    "question_ar": "ما هي خدمات الطب الشرعي الرقمي التي تقدمونها؟",
+    "answer": "We offer comprehensive digital forensics including:\n\n- Evidence acquisition and preservation\n- Forensic analysis of storage media\n- Email and document recovery\n- Mobile device forensics\n- Network forensics\n- Expert witness testimony\n\nOur services are court-admissible and follow strict chain-of-custody procedures.",
+    "answer_ar": "نقدم خدمات الطب الشرعي الرقمي الشاملة بما في ذلك:\n\n- الحصول على الأدلة والحفاظ عليها\n- التحليل الجنائي لوسائط التخزين\n- استعادة البريد الإلكتروني والمستندات\n- الطب الشرعي للأجهزة المحمولة\n- الطب الشرعي للشبكات\n- شهادة الشهود الخبراء\n\nخدماتنا مقبولة في المحكمة وتتبع إجراءات سلسلة الحفظ الصارمة.",
+    "category": "forensics",
+    "order": 13
+  }
+]

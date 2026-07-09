@@ -8,7 +8,7 @@ import {
   Info, Phone, MessageCircle, X, Laptop, MemoryStick
 } from 'lucide-react';
 import { useLanguage } from './LanguageContext';
-import { base44 } from '@/api/base44Client';
+import { diagnose } from '@/lib/diagnosis';
 import { createPortal } from 'react-dom';
 
 const devices = [
@@ -169,21 +169,7 @@ export default function PriceEstimatorModal({ open, onClose }) {
 
     setIsLoadingAI(true);
     try {
-      const ai = await base44.integrations.Core.InvokeLLM({
-        prompt: `Based on this data loss situation, provide expert recommendations:
-Device: ${device}, Symptoms: ${symptoms.join(', ')}, Prior attempts: ${attempted}, Urgency: ${urgency}.
-Provide: severity (low/medium/high/critical), recommended_action (1 sentence), explanation (2 sentences), dos (3 items), donts (3 items).`,
-        response_json_schema: {
-          type: 'object',
-          properties: {
-            severity: { type: 'string' },
-            recommended_action: { type: 'string' },
-            explanation: { type: 'string' },
-            dos: { type: 'array', items: { type: 'string' } },
-            donts: { type: 'array', items: { type: 'string' } },
-          },
-        },
-      });
+      const ai = diagnose({ deviceType: device, symptoms, attempts: attempted });
       setDiagnosis(ai);
     } catch { /* diagnosis optional */ }
     setIsLoadingAI(false);

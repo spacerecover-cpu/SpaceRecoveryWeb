@@ -1,21 +1,18 @@
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import { useLocation, Link } from 'react-router-dom';
 import { Home, Search, Phone, MessageCircle, AlertTriangle } from 'lucide-react';
 import { createPageUrl } from '@/utils';
 import { useLanguage } from '../components/common/LanguageContext';
-import { base44 } from '@/api/base44Client';
 import { track } from '@/lib/analytics';
 
 export default function PageNotFound({}) {
     const location = useLocation();
     const { isRTL } = useLanguage();
     const pageName = location.pathname.substring(1);
-    const [isAdmin, setIsAdmin] = useState(false);
 
     useEffect(() => {
         document.title = 'Page Not Found | Space Data Recovery';
         track('404_view', { path: location.pathname });
-        base44.auth.me().then(user => setIsAdmin(user?.role === 'admin')).catch(() => {});
     }, [location.pathname]);
 
     return (
@@ -36,15 +33,6 @@ export default function PageNotFound({}) {
                             : `The page "${pageName}" could not be found. It may have been moved or deleted.`}
                     </p>
                 </div>
-
-                {isAdmin && (
-                    <div className="mb-6 p-4 bg-amber-50 border border-amber-200 rounded-lg text-left">
-                        <p className="text-sm font-medium text-amber-800">Admin Note</p>
-                        <p className="text-sm text-amber-700 mt-1">
-                            This page hasn't been created yet. Ask the AI to implement it in the chat.
-                        </p>
-                    </div>
-                )}
 
                 <div className="flex flex-col sm:flex-row gap-3 justify-center mb-8">
                     <Link to={createPageUrl('Home')} className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-blue-600 text-white rounded-lg font-medium hover:bg-blue-700 transition-colors">

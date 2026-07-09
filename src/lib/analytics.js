@@ -1,11 +1,10 @@
-import { base44 } from '@/api/base44Client';
-
 /**
  * Analytics tracking utility.
  *
- * Future pages and components MUST use these helpers for all
- * user interaction tracking (WhatsApp clicks, phone clicks, form
- * submissions, CTA clicks, etc.).
+ * Pushes events into the browser `dataLayer` (Google Tag Manager / GA4) when it
+ * is present, and no-ops otherwise. The Base44 analytics backend was removed
+ * during the Cloudflare migration — to enable analytics, add GTM/GA to index.html
+ * so `window.dataLayer` exists.
  *
  * Usage:
  *   import { events } from '@/lib/analytics';
@@ -14,13 +13,8 @@ import { base44 } from '@/api/base44Client';
  */
 
 export function track(eventName, properties = {}) {
-  try {
-    base44.analytics.track({ eventName, properties: { ...properties, timestamp: new Date().toISOString() } });
-  } catch (e) {
-    // Silent fail — analytics must never break the app
-  }
-  if (typeof window !== 'undefined' && window.dataLayer) {
-    window.dataLayer.push({ event: eventName, ...properties });
+  if (typeof window !== 'undefined' && Array.isArray(window.dataLayer)) {
+    window.dataLayer.push({ event: eventName, ...properties, timestamp: new Date().toISOString() });
   }
 }
 

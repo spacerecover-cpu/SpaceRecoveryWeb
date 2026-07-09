@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Clock, BookOpen } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
+import { getBlogPosts } from '@/content';
 import { useLanguage } from '../common/LanguageContext';
 
 const staticPosts = [
@@ -53,7 +53,7 @@ export default function HDDRelatedPosts() {
   const [posts, setPosts] = useState(staticPosts);
 
   useEffect(() => {
-    base44.entities.BlogPost.filter({ published: true, category: 'guide' }, '-created_date', 3)
+    getBlogPosts({ publishedOnly: true, category: 'guide', limit: 3 })
       .then(data => { if (data?.length) setPosts(data); })
       .catch(() => {});
   }, []);

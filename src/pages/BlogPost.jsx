@@ -5,8 +5,7 @@ import { Calendar, Clock, ArrowLeft, Share2, Tag, User, Loader2 } from 'lucide-r
 import { createPageUrl } from '@/utils';
 import { Button } from '@/components/ui/button';
 import { useLanguage } from '../components/common/LanguageContext';
-import { blogPostsContent } from '../data/blogPostsData';
-import { base44 } from '@/api/base44Client';
+import { getBlogPostBySlug } from '@/content';
 import ReactMarkdown from 'react-markdown';
 import { track } from '@/lib/analytics';
 
@@ -23,41 +22,8 @@ export default function BlogPost() {
     window.scrollTo(0, 0);
     async function load() {
       setLoading(true);
-      // Try numeric id → static data first
-      const numId = parseInt(postId);
-      if (!isNaN(numId) && blogPostsContent[numId]) {
-        const s = blogPostsContent[numId];
-        setPost({
-          title: s.title,
-          title_ar: s.titleAr,
-          content: s.content,
-          content_ar: s.contentAr,
-          category: s.category,
-          featured_image: s.image,
-          read_time: s.readTime,
-          created_date: s.date,
-          author: s.author,
-          fromStatic: true,
-        });
-        setLoading(false);
-        return;
-      }
-      // Try DB by id (UUID) or by slug
-      try {
-        let dbPost = null;
-        // Try direct get by id (UUID)
-        if (postId && postId.includes('-')) {
-          dbPost = await base44.entities.BlogPost.get(postId).catch(() => null);
-        }
-        // Fallback: search by slug
-        if (!dbPost) {
-          const results = await base44.entities.BlogPost.filter({ slug: postId });
-          dbPost = results?.[0] || null;
-        }
-        setPost(dbPost);
-      } catch {
-        setPost(null);
-      }
+      const found = await getBlogPostBySlug(postId);
+      setPost(found);
       setLoading(false);
     }
     load();
@@ -69,7 +35,7 @@ export default function BlogPost() {
       const fullTitle = `${title} | Space Data Recovery Blog`;
       const desc = (isRTL ? post.content_ar : post.content)?.substring(0, 160) || '';
       const canonicalUrl = `https://www.spacedatarecovery.com/BlogPost?id=${postId}`;
-      const ogImage = post.featured_image || 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/17a50ea85_SpaceRecoveryLogoBlue.png';
+      const ogImage = post.featured_image || '/images/17a50ea85_SpaceRecoveryLogoBlue.png';
 
       document.title = fullTitle;
 
@@ -106,7 +72,7 @@ export default function BlogPost() {
         "image": ogImage,
         "datePublished": post.created_date,
         "author": { "@type": "Organization", "name": post.author || "Space Data Recovery" },
-        "publisher": { "@type": "Organization", "name": "Space Data Recovery", "logo": { "@type": "ImageObject", "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/17a50ea85_SpaceRecoveryLogoBlue.png" } },
+        "publisher": { "@type": "Organization", "name": "Space Data Recovery", "logo": { "@type": "ImageObject", "url": "/images/17a50ea85_SpaceRecoveryLogoBlue.png" } },
         "description": desc,
         "mainEntityOfPage": { "@type": "WebPage", "@id": canonicalUrl }
       });

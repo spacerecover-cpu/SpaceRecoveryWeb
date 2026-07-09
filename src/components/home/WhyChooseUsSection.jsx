@@ -12,7 +12,7 @@ const reasons = [
     description: "Our technicians are highly trained and certified in the latest data recovery techniques.",
     descriptionAr: "فنيونا مدربون ومعتمدون بأحدث تقنيات استعادة البيانات.",
     color: "from-blue-500 to-blue-600",
-    image: "https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/ed2c9c8b8_generated_image.png"
+    image: "/images/ed2c9c8b8_generated_image.png"
   },
   {
     icon: Shield,
@@ -21,7 +21,7 @@ const reasons = [
     description: "State-of-the-art clean room facility meeting international standards for data recovery.",
     descriptionAr: "مرفق غرفة نظيفة حديث يلبي المعايير الدولية لاستعادة البيانات.",
     color: "from-purple-500 to-purple-600",
-    image: "https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/2c8a454f0_generated_image.png"
+    image: "/images/2c8a454f0_generated_image.png"
   },
   {
     icon: Lock,
@@ -30,7 +30,7 @@ const reasons = [
     description: "Your data privacy and security are our top priority with strict protocols.",
     descriptionAr: "خصوصية بياناتك وأمنها هي أولويتنا القصوى مع بروتوكولات صارمة.",
     color: "from-green-500 to-green-600",
-    image: "https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/90d3a73b9_generated_image.png"
+    image: "/images/90d3a73b9_generated_image.png"
   },
   {
     icon: Target,
@@ -39,7 +39,7 @@ const reasons = [
     description: "Proven track record of successfully recovering data from complex cases.",
     descriptionAr: "سجل حافل بالنجاح في استعادة البيانات من حالات معقدة.",
     color: "from-red-500 to-red-600",
-    image: "https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/07f60e2dc_generated_image.png"
+    image: "/images/07f60e2dc_generated_image.png"
   },
   {
     icon: Clock,
@@ -48,7 +48,7 @@ const reasons = [
     description: "Quick evaluation within 24 hours and efficient recovery process.",
     descriptionAr: "تقييم سريع خلال 24 ساعة وعملية استعادة فعالة.",
     color: "from-orange-500 to-orange-600",
-    image: "https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/eb5b10495_generated_image.png"
+    image: "/images/eb5b10495_generated_image.png"
   },
   {
     icon: DollarSign,
@@ -57,7 +57,7 @@ const reasons = [
     description: "You only pay if we successfully recover your valuable data.",
     descriptionAr: "تدفع فقط إذا نجحنا في استعادة بياناتك القيمة.",
     color: "from-cyan-500 to-cyan-600",
-    image: "https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/d67992da5_generated_image.png"
+    image: "/images/d67992da5_generated_image.png"
   },
 ];
 

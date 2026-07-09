@@ -21,7 +21,7 @@ const recoveryServices = [
     description: 'Expert file retrieval from mechanical failures, logical corruption, and damaged hard drives.',
     descriptionAr: 'استرداد الملفات من الأعطال الميكانيكية والتلف المنطقي وأقراص التخزين التالفة.',
     href: 'HDDRecovery',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/e4ba78df0_generated_image.png',
+    image: '/images/e4ba78df0_generated_image.png',
     accentColor: '#2563eb',
   },
   {
@@ -31,7 +31,7 @@ const recoveryServices = [
     description: 'Professional recovery from NAND flash memory issues, firmware corruption, and electronic failures.',
     descriptionAr: 'الاسترداد الاحترافي من أعطال ذاكرة NAND وتلف البرامج الثابتة والأعطال الإلكترونية.',
     href: 'SSDRecovery',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/c0e340d02_generated_image.png',
+    image: '/images/c0e340d02_generated_image.png',
     accentColor: '#0891b2',
   },
   {
@@ -41,7 +41,7 @@ const recoveryServices = [
     description: 'Critical data extraction from failed RAID arrays, server configurations, and NAS systems.',
     descriptionAr: 'استخراج البيانات الحيوية من مصفوفات RAID الفاشلة وتكوينات الخادم وأنظمة NAS.',
     href: 'RAIDRecovery',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/eb5b10495_generated_image.png',
+    image: '/images/eb5b10495_generated_image.png',
     accentColor: '#ea580c',
   },
   {
@@ -51,7 +51,7 @@ const recoveryServices = [
     description: 'Specialists in regaining access to data from multi-disk NAS, SAN, and unified storage.',
     descriptionAr: 'متخصصون في استعادة الوصول إلى البيانات من أنظمة NAS و SAN متعددة الأقراص.',
     href: 'NASRecovery',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/3a413a918_generated_image.png',
+    image: '/images/3a413a918_generated_image.png',
     accentColor: '#16a34a',
   },
   {
@@ -61,7 +61,7 @@ const recoveryServices = [
     description: 'Retrieve photos, contacts, messages, and app data from damaged iPhones and Androids.',
     descriptionAr: 'استرداد الصور وجهات الاتصال والرسائل وبيانات التطبيقات من أجهزة iPhone و Android التالفة.',
     href: 'MobileRecovery',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/29429628e_generated_image.png',
+    image: '/images/29429628e_generated_image.png',
     accentColor: '#dc2626',
   },
   {
@@ -71,7 +71,7 @@ const recoveryServices = [
     description: 'Comprehensive data recovery for all Apple Mac computers, including logic board failures.',
     descriptionAr: 'استرداد شامل للبيانات لجميع أجهزة Apple Mac بما في ذلك أعطال اللوحة الرئيسية.',
     href: 'iMacRecovery',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/990190e7d_generated_image.png',
+    image: '/images/990190e7d_generated_image.png',
     accentColor: '#7c3aed',
   },
   {
@@ -81,7 +81,7 @@ const recoveryServices = [
     description: 'Effective data retrieval from non-booting computers, blue screens, and crashed systems.',
     descriptionAr: 'استرداد فعّال للبيانات من الحواسيب التي لا تُقلع وشاشات الموت الزرقاء والأنظمة المعطلة.',
     href: 'LaptopRecovery',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/d81c784e4_generated_image.png',
+    image: '/images/d81c784e4_generated_image.png',
     accentColor: '#ca8a04',
   },
   {
@@ -91,7 +91,7 @@ const recoveryServices = [
     description: 'Restore deleted or formatted photos and videos from SD cards, CF cards, and internal camera storage.',
     descriptionAr: 'استعادة الصور ومقاطع الفيديو المحذوفة أو المهيأة من بطاقات SD و CF وذاكرة الكاميرا.',
     href: 'CameraRecovery',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/cd91fbbda_generated_image.png',
+    image: '/images/cd91fbbda_generated_image.png',
     accentColor: '#0891b2',
   },
   {
@@ -101,7 +101,7 @@ const recoveryServices = [
     description: 'Specialized video forensics and recovery from surveillance systems, DVRs, and NVRs.',
     descriptionAr: 'الطب الشرعي المتخصص للفيديو والاسترداد من أنظمة المراقبة وأجهزة DVR و NVR.',
     href: 'CCTVRecovery',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/e267129bd_generated_image.png',
+    image: '/images/e267129bd_generated_image.png',
     accentColor: '#2563eb',
   },
   {
@@ -111,7 +111,7 @@ const recoveryServices = [
     description: 'Help restoring files encrypted by ransomware attacks through expert decryption and clean-up.',
     descriptionAr: 'المساعدة في استعادة الملفات المشفرة بواسطة هجمات برامج الفدية من خلال فك التشفير الاحترافي.',
     href: 'RansomwareRecovery',
-    image: 'https://media.base44.com/images/public/692c780a967ac9ebd28b7a0e/90d3a73b9_generated_image.png',
+    image: '/images/90d3a73b9_generated_image.png',
     accentColor: '#c026d3',
   },
 ];

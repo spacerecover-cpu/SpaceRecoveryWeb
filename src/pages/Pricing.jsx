@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../components/common/LanguageContext';
 import { createPageUrl } from '@/utils';
-import { base44 } from '@/api/base44Client';
+import { diagnose } from '@/lib/diagnosis';
 
 // ─── Data ────────────────────────────────────────────────────────────────────
 
@@ -260,21 +260,7 @@ export default function Pricing() {
     // Also fetch AI diagnosis
     setIsLoadingAI(true);
     try {
-      const ai = await base44.integrations.Core.InvokeLLM({
-        prompt: `Based on this data loss situation, provide expert recommendations:
-Device: ${device}, Symptoms: ${symptoms.join(', ')}, Prior attempts: ${attempted}, Urgency: ${urgency}.
-Provide: severity (low/medium/high/critical), recommended_action (1 sentence), explanation (2 sentences), dos (3 items), donts (3 items).`,
-        response_json_schema: {
-          type: 'object',
-          properties: {
-            severity: { type: 'string' },
-            recommended_action: { type: 'string' },
-            explanation: { type: 'string' },
-            dos: { type: 'array', items: { type: 'string' } },
-            donts: { type: 'array', items: { type: 'string' } },
-          },
-        },
-      });
+      const ai = diagnose({ deviceType: device, symptoms, attempts: attempted });
       setDiagnosis(ai);
     } catch {
       // diagnosis optional, don't block
@@ -488,7 +474,7 @@ Provide: severity (low/medium/high/critical), recommended_action (1 sentence), e
             {/* Image */}
             <div className="relative h-56 md:h-auto min-h-[220px] overflow-hidden">
               <img
-                src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/692c780a967ac9ebd28b7a0e/5f277d041_0_XMWf3f8SDIdRGMdn.jpg"
+                src="/images/5f277d041_0_XMWf3f8SDIdRGMdn.jpg"
                 alt="Why Data Recovery Is Expensive"
                 className="absolute inset-0 w-full h-full object-cover"
               />
